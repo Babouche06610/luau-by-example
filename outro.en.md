@@ -6,4 +6,6 @@ To go further: [official Luau docs](https://luau.org) · [Roblox Creator Hub](ht
 
 If a lesson helped you, a star helps the next person find it. More guides from [BOX² Studio](https://github.com/Babouche06610): [errors-explained](https://github.com/Babouche06610/errors-explained) · [Discord](https://discord.gg/krqDb83zG6) · [Support us](https://buymeacoffee.com/box2studio)
 
+**The BOX² Studio team:** Babouche (founder, lead developer) · killian.maro (co-lead developer) · slimecarlate (CMO) · SirMacFrog (designer) · lilayo (administrator)
+
 MIT license. Not affiliated with Roblox Corporation.

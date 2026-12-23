@@ -6,4 +6,6 @@ Pour aller plus loin : [doc officielle de Luau](https://luau.org) · [Roblox Cre
 
 Si une leçon t'a aidé, une étoile aide la personne suivante à trouver ce guide. Les autres guides de [BOX² Studio](https://github.com/Babouche06610) : [errors-explained](https://github.com/Babouche06610/errors-explained/blob/main/README.fr.md) · [Discord](https://discord.gg/krqDb83zG6) · [Nous soutenir](https://buymeacoffee.com/box2studio)
 
+**L'équipe BOX² Studio :** Babouche (fondateur, lead dev) · killian.maro (co-lead dev) · slimecarlate (CMO) · SirMacFrog (designer) · lilayo (administrateur)
+
 Licence MIT. Projet non affilié à Roblox Corporation.
